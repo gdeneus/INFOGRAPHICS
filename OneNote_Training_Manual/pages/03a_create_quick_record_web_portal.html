@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>3a - CREATE Quick New Patient Record (WEB PORTAL) — MAP OneNote Training</title>
+<style>
+  body { background:#EEF4F9; margin:0; padding:24px; font-family:'Segoe UI',sans-serif; }
+  .toolbar { max-width:860px; margin:0 auto 14px auto; display:flex; justify-content:space-between; align-items:center; background:#FFFFFF; padding:10px 16px; border-radius:10px; border:1px solid #C8DCEB; box-shadow:0 2px 6px rgba(13,36,84,0.06); }
+  .btn { background:#0072BC; color:#fff; border:none; padding:9px 16px; border-radius:6px; font-weight:600; cursor:pointer; font-size:13px; }
+  .btn:hover { background:#0D2454; }
+  .card { max-width:860px; margin:0 auto; background:#FFFFFF; padding:28px 32px; border-radius:12px; box-shadow:0 4px 14px rgba(13,36,84,0.08); }
+  @media print { .toolbar { display:none; } body { background:#fff; padding:0; } .card { box-shadow:none; padding:0; } }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <span style="color:#0D2454;font-weight:600;font-size:13px;">OneNote Ready &mdash; Click "Copy for OneNote", then press Ctrl+V inside your OneNote page</span>
+    <button class="btn" onclick="copyPage(this)">Copy Formatted Page for OneNote</button>
+  </div>
+  <div class="card">
+    
+<div id="onenote-content" style="font-family: 'Segoe UI', Calibri, Arial, sans-serif; color: #1A2639; line-height: 1.55; max-width: 860px;">
+  <table style="width:100%; border-collapse:collapse; margin-bottom:14px; background:#0D2454; color:#FFFFFF;">
+    <tr>
+      <td style="padding:14px 18px;">
+        <div style="font-size:11pt; color:#6EE8EE; font-weight:bold; text-transform:uppercase; letter-spacing:0.6px;">Medical Access Point &bull; Phase 2: Pre-Visit Clearance</div>
+        <div style="font-size:18pt; font-weight:bold; color:#FFFFFF; margin-top:4px;">3a - CREATE Quick New Patient Record (WEB PORTAL)</div>
+      </td>
+    </tr>
+  </table>
+
+  <table style="width:100%; border-collapse:collapse; margin-bottom:16px; border:1px solid #C8DCEB; background:#F4F9FC;">
+    <tr>
+      <td style="padding:8px 12px; border-right:1px solid #C8DCEB; width:24%;">
+        <strong style="color:#0D2454;">Priority:</strong><br/>
+        <span style="display:inline-block; padding:2px 8px; border-radius:4px; font-weight:bold; font-size:9.5pt; margin-top:3px; background:#0072BC;color:#FFFFFF;">P1 HIGH</span>
+      </td>
+      <td style="padding:8px 12px; border-right:1px solid #C8DCEB; width:30%;">
+        <strong style="color:#0D2454;">Owner Role:</strong><br/>
+        <span style="color:#0072BC; font-weight:bold;">ADMIN</span>
+      </td>
+      <td style="padding:8px 12px; width:46%;">
+        <strong style="color:#0D2454;">Target SLA:</strong><br/>
+        <span style="color:#00828A; font-weight:bold;">Same day as intake</span>
+      </td>
+    </tr>
+  </table>
+
+  <div style="background:#EDF7F8; border-left:4px solid #00A1A7; padding:10px 14px; margin-bottom:16px;">
+    <strong style="color:#0D2454;">Goal:</strong> Keep the Web Portal lightweight as our patient-facing front door without creating messy duplicate clinical records.<br/>
+    <strong style="color:#00828A;">Why This Matters:</strong> Because MAP uses both a Web Portal and Desktop EHR, keeping a strict boundary prevents staff from wasting hours typing the same data twice.
+  </div>
+
+  <h2 style="color:#0D2454; font-size:13.5pt; border-bottom:2px solid #00A1A7; padding-bottom:4px; margin-top:18px;">Step-by-Step Day-1 Checklist</h2>
+  <table style="width:100%; border-collapse:collapse; margin-bottom:16px;">
+    <tr style="background:#FFFFFF; border-bottom:1px solid #E1ECF4;">
+      <td style="padding:8px 10px; width:32px; vertical-align:top; font-size:13pt; color:#0072BC;">&#9744;</td>
+      <td style="padding:8px 10px; vertical-align:top;"><strong style="color:#0D2454;">Step 1:</strong> Use the Web Portal ONLY to create/capture the quick front-door profile (Name, DOB, Mobile, Email, Appointment Slot, and Digital Intake Link).</td>
+    </tr>
+    <tr style="background:#F7FBFE; border-bottom:1px solid #E1ECF4;">
+      <td style="padding:8px 10px; width:32px; vertical-align:top; font-size:13pt; color:#0072BC;">&#9744;</td>
+      <td style="padding:8px 10px; vertical-align:top;"><strong style="color:#0D2454;">Step 2:</strong> If the patient self-registered online, open their Web Portal profile and verify Name, DOB, Phone, and attached ID/Insurance photos are present.</td>
+    </tr>
+    <tr style="background:#FFFFFF; border-bottom:1px solid #E1ECF4;">
+      <td style="padding:8px 10px; width:32px; vertical-align:top; font-size:13pt; color:#0072BC;">&#9744;</td>
+      <td style="padding:8px 10px; vertical-align:top;"><strong style="color:#0D2454;">Step 3:</strong> NEVER enter full clinical SOAP notes, detailed billing/ERA history, or diagnostic tracking inside the Web Portal — those belong ONLY in the Desktop EHR.</td>
+    </tr>
+    <tr style="background:#F7FBFE; border-bottom:1px solid #E1ECF4;">
+      <td style="padding:8px 10px; width:32px; vertical-align:top; font-size:13pt; color:#0072BC;">&#9744;</td>
+      <td style="padding:8px 10px; vertical-align:top;"><strong style="color:#0D2454;">Step 4:</strong> Immediately proceed to Page 3b to transfer the verified record ONCE into Desktop EHR, then stamp the Web Portal note with: SYNCED-DESKTOP [Your Initials] [Date].</td>
+    </tr>
+  </table>
+  <h2 style="color:#9B1C1C; font-size:13pt; border-bottom:2px solid #D32F2F; padding-bottom:4px; margin-top:18px;">Common Pitfalls &amp; When to Escalate</h2>
+  <table style="width:100%; border-collapse:collapse; margin-bottom:16px; border:1px solid #F2C9C9; font-size:10pt;">
+    <tr style="background:#FDF2F2; color:#9B1C1C;"><th style="padding:8px 10px; text-align:left; border:1px solid #F2C9C9; width:38%;">Situation / Pitfall</th><th style="padding:8px 10px; text-align:left; border:1px solid #F2C9C9;">Exact Action to Take</th></tr>
+    <tr><td style="padding:8px 10px; border:1px solid #F2C9C9; font-weight:bold; color:#7F1D1D; vertical-align:top;">Typing updates in Web Portal instead of Desktop EHR</td><td style="padding:8px 10px; border:1px solid #F2C9C9; vertical-align:top;">If a patient later changes their address, phone, or insurance, ALWAYS update Desktop EHR first so billing never uses stale info.</td></tr>
+  </table>
+  <div style="font-size:9pt; color:#607D8B; border-top:1px solid #D6E4F0; padding-top:8px; margin-top:14px;">
+    <strong>Medical Access Point</strong> &bull; Phone: (561) 899-6998 &bull; Fax: (561) 899-6997 &bull; www.medicalaccesspoint.com &bull; Day-1 Training Manual
+  </div>
+</div>
+  </div>
+<script>
+function copyPage(btn) {
+  const el = document.getElementById('onenote-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  document.execCommand('copy');
+  sel.removeAllRanges();
+  btn.textContent = 'Copied! Now Ctrl+V in OneNote';
+  btn.style.background = '#00A1A7';
+  setTimeout(() => { btn.textContent = 'Copy Formatted Page for OneNote'; btn.style.background = '#0072BC'; }, 2600);
+}
+</script>
+</body>
+</html>

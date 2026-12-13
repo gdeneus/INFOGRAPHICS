@@ -1,0 +1,818 @@
+[
+  {
+    "slug": "00_start_here_day1_quickstart",
+    "title": "00 - START HERE: Day-1 Quick-Start & Daily Schedule",
+    "level": 1,
+    "phase": "Welcome & Orientation",
+    "priority": "P0 CRITICAL",
+    "owner": "ALL STAFF",
+    "sla": "Read on Day 1",
+    "goal": "Understand Medical Access Point's mission, your exact daily schedule, key phone/portal rules, and when to escalate to Darnelle Faveur, IMG, FNP-BC, ARNP.",
+    "why": "Medical Access Point brings compassionate primary care directly to adult patients through Telehealth and In-Home House Calls. As our helper, YOU are the warm voice patients hear first and the engine that keeps charts, labs, and billing running smoothly.",
+    "steps": [
+      "Review our core contact details: Phone (561) 899-6998 | Fax (561) 899-6997 | Web www.medicalaccesspoint.com | Email info@medicalaccesspoint.com.",
+      "Memorize our Golden Rule of Software: Desktop EHR is our ONLY Master Clinical & Billing Record. Web Portal is ONLY the patient front door for scheduling & intake.",
+      "Memorize our 911 Safety Rule: If ANY caller reports chest pain, trouble breathing, stroke signs, severe bleeding, or an emergency — stop intake immediately and instruct them to hang up and call 911.",
+      "Follow the Daily Time-Blocked Schedule below so morning prep, midday visits, and afternoon billing never collide.",
+      "Keep HIPAA strict at all times: lock your screen when stepping away, never text full SSNs or clinical notes from a personal phone, and verify Name + Date of Birth on every call."
+    ],
+    "table_title": "Your Daily Operating Rhythm (Time-Blocked Schedule)",
+    "table_headers": [
+      "Time Block",
+      "Admin / Helper Priority Tasks",
+      "Provider (Darnelle Faveur, ARNP)"
+    ],
+    "table_rows": [
+      [
+        "8:00 – 9:30 AM",
+        "Check overnight voicemails/web requests; run 48-hr Eligibility Checks; send 24-hr visit confirmations & video links/gate checks.",
+        "Review day's House-Call route cluster & Telehealth queue; review urgent labs."
+      ],
+      [
+        "9:30 AM – 3:30 PM",
+        "Answer calls, book visits, send digital intake; sync Web Portal → Desktop EHR; post ERAs & fix clearinghouse rejections (<48 hrs).",
+        "Conduct House-Call & Telehealth visits; chart in real time; send e-Rx & orders."
+      ],
+      [
+        "3:30 – 5:30 PM",
+        "Scrub & submit clean claims for locked charts (<72 hrs); reconcile MAP bank deposits; send differentiated patient bills.",
+        "Lock all remaining charts (<48 hrs); sign off pending lab/diagnostic results."
+      ],
+      [
+        "Fridays (15 Min)",
+        "Prepare 5-metric KPI snapshot & list of open labs/referrals >7 days.",
+        "Founder KPI Huddle: review denials, A/R aging & next week's schedule."
+      ]
+    ],
+    "script_title": "Standard MAP Phone Greeting (Use on Every Call)",
+    "script": "\"Thank you for calling Medical Access Point, where healthcare comes to you! This is [Your Name] speaking. How may I help you today?\"",
+    "pitfalls": [
+      [
+        "Unsure about a clinical question (symptoms, dosage, medical advice)",
+        "NEVER give medical advice. Take a clear message (Name, DOB, Callback #, Question) and flag it for Darnelle Faveur, ARNP."
+      ],
+      [
+        "Angry or confused caller",
+        "Stay calm, empathetic, and respectful. Say: \"I completely understand your concern and want to make sure we take great care of you—let me document this and have our lead team follow up promptly.\""
+      ],
+      [
+        "Tech issue or missing login",
+        "Note the exact screen/error message and notify Founder immediately; never share passwords over unencrypted text."
+      ]
+    ]
+  },
+  {
+    "slug": "01_new_patient_call_schedule_visit",
+    "title": "1 - NEW PATIENT CALL / SCHEDULE A VISIT",
+    "level": 1,
+    "phase": "Phase 1: Intake & Scheduling",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN",
+    "sla": "Answer live or return call < 2 hrs",
+    "goal": "Warmly greet new or returning patients, screen for emergencies, determine Telehealth vs. House-Call eligibility, and capture accurate initial details.",
+    "why": "First impressions build trust. Catching visit type, state/location, and emergency red flags in the first 2 minutes prevents wasted scheduling, denied claims, and unsafe delays.",
+    "steps": [
+      "Answer warmly using the standard MAP greeting and ask how we can help them today.",
+      "Perform a quick Emergency Screen: if chest pain, shortness of breath, sudden weakness/slurred speech, or severe injury → instruct caller to dial 911 immediately.",
+      "Ask if they are a NEW or RETURNING patient, then IMMEDIATELY check Desktop EHR (Page 4) before creating any new record.",
+      "Identify the Visit Type and verify service eligibility:\n   • Telehealth Visit: Confirm the patient will be physically located in an active licensed state (FL, GA, TX, MD, ME, MA, or NJ) during the visit.\n   • House-Call Primary Care: Confirm full street address is within Palm Beach County, FL (Boynton Beach, Delray Beach, Boca Raton, Lake Worth, West Palm Beach & surrounding areas).",
+      "Collect essential scheduling info: Full Legal Name (exact spelling), Date of Birth, Mobile Phone (SMS-capable), Email Address, Reason for Visit, and Insurance Type (Medicare, Medicaid, Commercial, or Self-Pay).",
+      "Place a tentative/requested visit slot on the schedule and move immediately to Page 2 (Approve/Deny Visit Time Slot)."
+    ],
+    "table_title": "Quick Visit-Type Routing Reference",
+    "table_headers": [
+      "Visit Type",
+      "Where Available",
+      "Ideal Patient Need",
+      "Key Check Required"
+    ],
+    "table_rows": [
+      [
+        "Telehealth Visit",
+        "FL, GA, TX, MD, ME, MA, NJ",
+        "Acute illness, follow-ups, prescription refills, mental health, medical weight loss",
+        "Smartphone/tablet/computer with camera + internet"
+      ],
+      [
+        "House-Call Primary Care",
+        "Palm Beach County, FL",
+        "Homebound/elderly seniors, chronic care, full physicals, mobile labs/EKG/wound care",
+        "Exact street address, gate code, caregiver availability"
+      ]
+    ],
+    "script_title": "New Patient Intake Call Flow Script",
+    "script": "\"I'd love to get you scheduled! First, just to make sure you're safe—are you experiencing any emergency symptoms like chest pain or trouble breathing? ... Wonderful. Are you looking for a convenient Telehealth video visit or an in-home House-Call visit? ... May I get the exact spelling of your legal name, your date of birth, and the best mobile number to text your intake forms?\"",
+    "pitfalls": [
+      [
+        "Caller is outside Palm Beach County asking for a House Call",
+        "Politely explain our in-home radius is Palm Beach County and offer a fast HIPAA-secure Telehealth visit if they are in FL, GA, TX, MD, ME, MA, or NJ."
+      ],
+      [
+        "Caller is an adult child calling for an elderly parent",
+        "Welcome them warmly! Capture BOTH the patient's legal info AND the caregiver's name, relationship, and phone number (note POA/healthcare proxy if applicable)."
+      ]
+    ]
+  },
+  {
+    "slug": "02_approve_deny_scheduled_slot",
+    "title": "2 - APPROVE / DENY SCHEDULED VISIT TIME SLOT",
+    "level": 1,
+    "phase": "Phase 1: Intake & Scheduling",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN / PROVIDER",
+    "sla": "Same business day (< 4 hrs)",
+    "goal": "Review every requested web or phone time slot against clinical availability, house-call drive times, and state licensure before locking it onto the calendar.",
+    "why": "Unchecked online bookings create impossible driving gaps between cities or double-booked telehealth visits. Fast approval keeps patients from calling another clinic.",
+    "steps": [
+      "Check the Provider calendar for conflicts and verify visit duration (New Patient: 45–60 min; Follow-Up / Telehealth: 20–30 min).",
+      "For House Calls, check the city/ZIP of the appointments immediately before and after this slot — ensure at least 30–45 minutes of travel buffer (cluster Boynton/Delray together, Boca together, WPB/Lake Worth together).",
+      "Verify the visit matches our operating hours (Mon–Fri 8 AM–8 PM | Sat–Sun 8 AM–6 PM) and that any needed mobile diagnostics (EKG/labs/wound kit) are flagged.",
+      "If APPROVED: Mark slot 'Confirmed Pending Intake' and proceed immediately to Page 2a (Call to Secure) and Page 2b (Send Intake Form).",
+      "If DENIED / NEEDS ADJUSTMENT: Never just click 'Decline' silently! Immediately call or text the patient offering 2 specific alternative time slots."
+    ],
+    "table_title": "Slot Approval Checklist",
+    "table_headers": [
+      "Check Item",
+      "Approve If...",
+      "Reschedule / Offer Alternate If..."
+    ],
+    "table_rows": [
+      [
+        "Travel Buffer (House Call)",
+        "30–45+ min buffer or same city cluster",
+        "Back-to-back across opposite ends of county"
+      ],
+      [
+        "Telehealth State",
+        "Patient is in FL, GA, TX, MD, ME, MA, or NJ",
+        "Patient is traveling outside licensed states"
+      ],
+      [
+        "Scope of Care",
+        "Primary care, chronic care, acute non-emergency, wellness",
+        "Emergency symptoms (direct to 911/ER)"
+      ]
+    ],
+    "script_title": "Polite Rescheduling Script (When Requested Slot Isn't Available)",
+    "script": "\"Hi [Name], this is [Your Name] from Medical Access Point regarding your request for [Requested Day/Time]. Our provider is completing another home visit across town at that hour, so we want to make sure your visit is completely unhurried. Would [Option 1] or [Option 2] work better for you?\"",
+    "pitfalls": [
+      [
+        "Denying a web booking without calling",
+        "Always contact the patient first — silent cancellations lose patients and create frustration."
+      ],
+      [
+        "Forgetting to note mobile diagnostic needs",
+        "If the patient mentions needing blood work, EKG, or wound care, add a tag [MOBILE KIT] right in the calendar event title!"
+      ]
+    ]
+  },
+  {
+    "slug": "02a_call_patient_secure_visit",
+    "title": "2a - Call Patient to Secure Scheduled Visit",
+    "level": 2,
+    "phase": "Phase 1: Intake & Scheduling",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN",
+    "sla": "Within 2 hrs of slot approval",
+    "goal": "Verbally confirm the appointment date, time, visit mode, and set clear expectations for completing digital intake before the visit.",
+    "why": "A brief 2-minute confirmation call cuts no-shows in half and builds immediate personal warmth with patients and caregivers.",
+    "steps": [
+      "Dial the patient's primary phone (or caregiver's phone if noted).",
+      "Confirm the exact Date, Time Window, and Visit Type (Telehealth video vs. In-Home House Call).",
+      "Confirm their mobile number/email where you will text/send the intake link right after hanging up.",
+      "Explain clearly that completing the intake form + uploading ID & insurance card at least 24–48 hours before the visit ensures zero delays on visit day.",
+      "If no answer: leave a warm, HIPAA-safe voicemail (never mention medical conditions in voicemail!) AND send a follow-up confirmation SMS.",
+      "Log 'Confirmation Call Completed' or 'VM #1 Left + SMS Sent' in appointment notes."
+    ],
+    "script_title": "Confirmation Call & Voicemail Scripts",
+    "script": "LIVE CALL: \"Hi [Name], this is [Your Name] calling from Medical Access Point to confirm your [Telehealth / House-Call] visit with Darnelle Faveur, ARNP on [Day, Date] at [Time]. Right after our call, I'm texting you a quick intake link so we can verify your insurance ahead of time. Do you have any questions for me today?\"\n\nVOICEMAIL (HIPAA-SAFE): \"Hello [Name], this is [Your Name] from Medical Access Point calling to confirm your upcoming appointment. Please call or text us back at (561) 899-6998 so we can finalize your time slot. Thank you and have a wonderful day!\"",
+    "pitfalls": [
+      [
+        "Leaving clinical details on voicemail",
+        "HIPAA violation risk! Only state your name, 'Medical Access Point', callback number (561) 899-6998, and request to confirm an appointment."
+      ],
+      [
+        "Elderly patient struggles with digital links",
+        "Offer to walk through key intake questions over the phone with them or send the link to their trusted family caregiver."
+      ]
+    ]
+  },
+  {
+    "slug": "02b_send_text_patient_intake_form",
+    "title": "2b - SEND / TEXT PATIENT INTAKE FORM",
+    "level": 2,
+    "phase": "Phase 1: Intake & Scheduling",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN",
+    "sla": "Within 1 hr of securing visit",
+    "goal": "Deliver the digital intake packet immediately and track completion so every patient arrives cleared and consented.",
+    "why": "Missing consents, unsigned financial policies, or unreadable insurance cards are the #1 cause of delayed visits and unpaid claims.",
+    "steps": [
+      "Send the Web Portal intake link via SMS (fastest completion!) and backup Email.",
+      "Verify the packet includes all 5 required items:\n   1. Patient Demographics & Emergency Contact\n   2. Medical History, Allergies, Current Medications & Preferred Pharmacy\n   3. Photo Upload of Government ID + Insurance Card (Front & Back)\n   4. Signed HIPAA Privacy Notice & Consent to Treat (Telehealth / Home Visit)\n   5. Signed Financial Policy / Self-Pay Agreement",
+      "Set a 24-hour check-back reminder: if the form is not completed within 24 hours of sending, send one friendly SMS nudge (or assist by phone).",
+      "As soon as the completed intake arrives, proceed immediately to Page 3a/3b (Sync to Desktop EHR)."
+    ],
+    "script_title": "Copy-Paste Intake Text Message (SMS)",
+    "script": "\"Hi [Name]! Thank you for scheduling with Medical Access Point for [Date] at [Time]. Please take 3 minutes to complete your secure patient intake & upload a photo of your ID and insurance card here: [Portal Link]. Need help? Call us at (561) 899-6998!\"",
+    "pitfalls": [
+      [
+        "Blurry insurance card photo",
+        "Check both front and back immediately upon receipt! If member ID or group # is blurry, politely text asking for a clearer photo in bright light."
+      ],
+      [
+        "Missing preferred pharmacy",
+        "Always ask for Pharmacy Name + Street/City so the provider can e-prescribe smoothly on visit day."
+      ]
+    ]
+  },
+  {
+    "slug": "03a_create_quick_record_web_portal",
+    "title": "3a - CREATE Quick New Patient Record (WEB PORTAL)",
+    "level": 1,
+    "phase": "Phase 2: Pre-Visit Clearance",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN",
+    "sla": "Same day as intake",
+    "goal": "Keep the Web Portal lightweight as our patient-facing front door without creating messy duplicate clinical records.",
+    "why": "Because MAP uses both a Web Portal and Desktop EHR, keeping a strict boundary prevents staff from wasting hours typing the same data twice.",
+    "steps": [
+      "Use the Web Portal ONLY to create/capture the quick front-door profile (Name, DOB, Mobile, Email, Appointment Slot, and Digital Intake Link).",
+      "If the patient self-registered online, open their Web Portal profile and verify Name, DOB, Phone, and attached ID/Insurance photos are present.",
+      "NEVER enter full clinical SOAP notes, detailed billing/ERA history, or diagnostic tracking inside the Web Portal — those belong ONLY in the Desktop EHR.",
+      "Immediately proceed to Page 3b to transfer the verified record ONCE into Desktop EHR, then stamp the Web Portal note with: SYNCED-DESKTOP [Your Initials] [Date]."
+    ],
+    "pitfalls": [
+      [
+        "Typing updates in Web Portal instead of Desktop EHR",
+        "If a patient later changes their address, phone, or insurance, ALWAYS update Desktop EHR first so billing never uses stale info."
+      ]
+    ]
+  },
+  {
+    "slug": "03b_create_master_record_desktop_ehr",
+    "title": "3b - CREATE Master New Patient Record (DESKTOP EHR)",
+    "level": 1,
+    "phase": "Phase 2: Pre-Visit Clearance",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN",
+    "sla": "Within 24 hrs of intake return",
+    "goal": "Establish ONE clean, verified Master Patient Record in Desktop EHR with zero typos and zero duplicates.",
+    "why": "One single mistyped letter in a patient's name, DOB, or Member ID causes automatic clearinghouse claim rejections. Clean entry here saves hours of rework later!",
+    "steps": [
+      "FIRST run a 3-point search in Desktop EHR (Page 4) to confirm the patient does not already exist.",
+      "Open the completed Web Portal intake side-by-side with Desktop EHR.",
+      "Enter Legal First Name, Middle Initial, Last Name, Date of Birth, Sex, Mailing/Home Address, Mobile Phone, and Email — matching the Government ID and Insurance Card character-for-character.",
+      "Enter Insurance Subscriber details (Payer Name, Member ID, Group #, Relationship to Subscriber, Secondary Insurance if any).",
+      "Upload/attach the PDF/images of: Photo ID, Insurance Card (Front & Back), and Signed Consent Forms into the Desktop EHR Documents tab.",
+      "Enter Preferred Pharmacy, Emergency Contact / Caregiver Name & Phone, and initial Medication/Allergy list if provided.",
+      "FINAL SYNC STAMP: Switch back to the Web Portal note and type: SYNCED-DESKTOP [Your Initials] [MM/DD/YY]. This signals to everyone that the transfer is 100% done!"
+    ],
+    "table_title": "Zero-Duplicate Web ↔ Desktop Sync Rule",
+    "table_headers": [
+      "System",
+      "Official Role",
+      "Allowed Data",
+      "Sync Rule"
+    ],
+    "table_rows": [
+      [
+        "Web Portal (3a)",
+        "Patient Front Door",
+        "Online booking, intake forms, SMS links, initial uploads",
+        "Mark SYNCED-DESKTOP once copied"
+      ],
+      [
+        "Desktop EHR (3b)",
+        "SINGLE MASTER RECORD",
+        "Verified demographics, eligibility, SOAP notes, orders, claims, billing",
+        "All ongoing updates live HERE"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Using a nickname instead of legal name",
+        "Always put Legal Name from the insurance card in the Name field; put nicknames in parentheses or Preferred Name field so claims match the payer!"
+      ],
+      [
+        "Forgetting the SYNCED stamp",
+        "Without the stamp, another helper may re-enter the patient and create a duplicate chart."
+      ]
+    ]
+  },
+  {
+    "slug": "04_find_patient_record",
+    "title": "4 - FIND PATIENT RECORD (Duplicate Prevention)",
+    "level": 1,
+    "phase": "Phase 2: Pre-Visit Clearance",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN",
+    "sla": "Before EVERY scheduling or billing action",
+    "goal": "Locate existing patient charts accurately every time so medical history, labs, and balances never get split across two duplicate records.",
+    "why": "Duplicate charts are dangerous clinically (missed allergies/meds) and costly financially (claims billed under the wrong ID).",
+    "steps": [
+      "Always search Desktop EHR using the 3-Point Search Method:\n   1. Search by Date of Birth first (most reliable when names are hyphenated or spelled differently!).\n   2. Cross-check with first 3 letters of Last Name.\n   3. Confirm with Mobile Phone Number or Home Address.",
+      "Be mindful of compound/hyphenated names common in Haitian, Hispanic, and married patient names (e.g., Jean Jacques, Pierre-Louis, Garcia Lopez) — search by DOB or partial last name if full name doesn't appear.",
+      "When you find a returning patient, confirm verbally: \"Is your address still [Address] and is your insurance still [Payer]?\"",
+      "If you ever spot TWO duplicate charts for the same patient: DO NOT delete anything on your own — flag both chart IDs immediately for the Practice Manager / Founder to merge safely."
+    ],
+    "pitfalls": [
+      [
+        "Searching only exact full name and assuming 'Not Found'",
+        "Always double-check by Date of Birth before clicking 'Create New Patient'!"
+      ]
+    ]
+  },
+  {
+    "slug": "05_check_eligibility",
+    "title": "5 - CHECK ELIGIBILITY (48–72 Hrs Pre-Visit)",
+    "level": 1,
+    "phase": "Phase 2: Pre-Visit Clearance",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN / BILLING",
+    "sla": "48–72 hours BEFORE visit",
+    "goal": "Confirm active insurance coverage, exact patient financial responsibility, and whether Home Visits or Telehealth are covered BEFORE the provider sees the patient.",
+    "why": "Running eligibility 48–72 hours ahead is the #1 way to eliminate surprise denials and awkward billing disputes after care is delivered.",
+    "steps": [
+      "Every morning at 8:00 AM, pull the schedule for appointments 2–3 days ahead.",
+      "Run real-time eligibility in the Clearinghouse / Payer Portal (Medicare, Medicaid, or Commercial) using Member ID + Legal Name + DOB.",
+      "Verify ALL 6 critical items:\n   1. Policy Status = ACTIVE for the Date of Service\n   2. Plan Type (Traditional Medicare, Medicare Advantage HMO/PPO, Medicaid Managed Care, Commercial)\n   3. PCP Assignment (For HMO/Medicaid plans: does the plan require Darnelle Faveur / MAP to be listed as PCP or need authorization?)\n   4. Benefit Coverage for Home Visits (POS 12) and/or Telehealth (POS 10/02)\n   5. Copay $, Remaining Deductible $, and Coinsurance %\n   6. Secondary Insurance (if any — e.g., Medicare + Medicaid dual-eligible)",
+      "Document the Eligibility Confirmation Reference # and breakdown clearly in the Desktop EHR Billing Alert box.",
+      "Branch immediately:\n   • Active & Covered → Proceed to Page 6 (Confirm copay & send 24-hr prep).\n   • Inactive / Uninsured / Out-of-Network → Proceed to Page 6 (Uninsured & Self-Pay Advisory)."
+    ],
+    "table_title": "Insurance Verification Quick Reference",
+    "table_headers": [
+      "Payer Type",
+      "What to Watch Closely",
+      "Action If Issue Found"
+    ],
+    "table_rows": [
+      [
+        "Traditional Medicare (Part B)",
+        "Check Part B active + annual deductible remaining + secondary Medigap/Medicaid",
+        "Note 20% coinsurance if no secondary"
+      ],
+      [
+        "Medicare Advantage / HMO",
+        "Check In-Network status & whether PCP assignment/referral is required",
+        "Contact patient 48 hrs ahead to update PCP or review self-pay"
+      ],
+      [
+        "Medicaid / Managed Care",
+        "Verify active month-by-month eligibility & assigned Managed Care Plan (MCO)",
+        "Never assume last month's Medicaid is still active!"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Waiting until the morning of the visit to check eligibility",
+        "If a patient's Medicaid lapsed or HMO is out-of-network, waiting until visit day leaves zero time to fix it — ALWAYS run 48–72 hours early!"
+      ]
+    ]
+  },
+  {
+    "slug": "06_uninsured_selfpay_advisory_24hr_prep",
+    "title": "6 - UNINSURED / SELF-PAY ADVISORY + 24-HR PREP",
+    "level": 1,
+    "phase": "Phase 2: Pre-Visit Clearance",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN",
+    "sla": "24–48 hours BEFORE visit",
+    "goal": "Give uninsured/self-pay patients warm, crystal-clear pricing upfront (with Good Faith Estimate) AND complete 24-hour logistics prep for EVERY patient.",
+    "why": "Transparency builds deep trust, fulfills federal No Surprises Act rules (Good Faith Estimate), ensures upfront payment collection, and prevents wasted house-call trips.",
+    "steps": [
+      "FOR UNINSURED / SELF-PAY PATIENTS:\n   • Call or text 24–48 hours ahead to explain our transparent Self-Pay visit fee clearly.\n   • Provide a written Good Faith Estimate (visit fee + note that optional labs/diagnostics are quoted before ordering).\n   • Explain accepted payment methods (Credit/Debit Card, Online Portal Link, Zelle/Cash if approved) and collect payment or signed payment agreement BEFORE the visit.",
+      "FOR INSURED PATIENTS WITH COPAY / DEDUCTIBLE:\n   • Politely let them know their expected copay amount so they are prepared at check-in.",
+      "FOR ALL PATIENTS (24-HOUR CONFIRMATION & LOGISTICS PREP):\n   • Send 24-hour confirmation text/call.\n   • If TELEHEALTH: Send HIPAA video link + remind patient to test camera/audio 5 minutes early in a quiet, well-lit room.\n   • If HOUSE-CALL: Confirm exact address, apartment/building/gate code, parking instructions, pets put away, and caregiver presence."
+    ],
+    "script_title": "Warm Self-Pay Advisory & 24-Hr Reminder Scripts",
+    "script": "SELF-PAY ADVISORY: \"Hi [Name], this is [Your Name] at Medical Access Point! We're looking forward to caring for you on [Date] at [Time]. Since you'll be visiting as a self-pay patient, your visit fee is $[Amount], and we always review any optional lab or test costs with you before ordering. You can pay securely right here [Payment Link] or at check-in. Please reply YES to confirm!\"\n\nHOUSE-CALL 24-HR PREP: \"Hi [Name], confirming your Medical Access Point house call tomorrow [Date] around [Time Window] at [Address]. Is there a gate code, parking tip, or anything our provider should know before arriving? Reply YES to confirm!\"",
+    "pitfalls": [
+      [
+        "Arriving at a gated community with no gate code",
+        "Always confirm gate/buzzer code 24 hours ahead — it saves 15–20 minutes of delayed schedule time!"
+      ],
+      [
+        "Surprising a patient with a bill after the visit",
+        "Clear, compassionate upfront communication prevents almost every billing dispute later."
+      ]
+    ]
+  },
+  {
+    "slug": "07_patient_visit_day_create_encounter",
+    "title": "7 - PATIENT VISIT DAY - Create Encounter & Check-In",
+    "level": 1,
+    "phase": "Phase 3: Visit & Clinical Care",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN / PROVIDER",
+    "sla": "At start of visit",
+    "goal": "Check the patient in smoothly, verify identity and consents, collect any due copay/self-pay upfront, and open a clean Encounter in Desktop EHR.",
+    "why": "Collecting copays/self-pay at check-in (instead of chasing bills 60 days later) keeps cash flow healthy and lets the provider focus 100% on patient care.",
+    "steps": [
+      "Morning Readiness Check (8:00 AM): Confirm today's full patient list has Desktop EHR Master Records, active Eligibility notes, and signed Consents.",
+      "Check-In Verification: Confirm TWO patient identifiers (Full Legal Name + Date of Birth).",
+      "Upfront Collection: Collect due Copay or Self-Pay fee, issue receipt immediately, and record payment in Desktop EHR.",
+      "Create Encounter in Desktop EHR: Select exact Date of Service, Visit Type (New vs. Established, Telehealth vs. House-Call), and Chief Complaint.",
+      "For Telehealth: Confirm patient's physical state/address at the start of the call and verbal consent to telehealth.",
+      "Hand off smoothly to Darnelle Faveur, IMG, FNP-BC, ARNP for the clinical visit."
+    ],
+    "pitfalls": [
+      [
+        "Opening an encounter under the wrong Visit Type",
+        "Double-check New Patient vs. Established Patient (established = seen within past 3 years) so CPT billing matches automatically."
+      ],
+      [
+        "Forgetting to log collected copay in EHR",
+        "Always post the copay immediately so the billing team doesn't accidentally bill the patient a second time!"
+      ]
+    ]
+  },
+  {
+    "slug": "08_chart_for_the_encounter",
+    "title": "8 - CHART FOR THE ENCOUNTER (Provider + Admin Support)",
+    "level": 1,
+    "phase": "Phase 3: Visit & Clinical Care",
+    "priority": "P0 CRITICAL",
+    "owner": "PROVIDER (ADMIN ASSISTS)",
+    "sla": "Lock chart within 24–48 hours",
+    "goal": "Ensure every clinical note is accurate, complete, properly coded (ICD-10, CPT, POS), and locked within 48 hours so claims go out cleanly.",
+    "why": "Every unlocked chart is frozen revenue and a compliance risk. Locking charts within 24–48 hours powers our entire 72-hour clean-claim engine.",
+    "steps": [
+      "Provider completes the SOAP note (Subjective, Objective/Vitals, Assessment, Plan) and documents medical necessity.",
+      "Verify exact Place of Service (POS) & CPT Coding before locking:\n   • House-Call Primary Care: POS 12 (Home) + Home Visit CPT (99341–99345 New / 99347–99350 Established)\n   • Telehealth (Patient at Home): POS 10 (or POS 02 per payer policy) + Modifier 95 (or GT if Medicaid requires)",
+      "Link every billed CPT code to supporting ICD-10 diagnosis codes.",
+      "Review sub-actions immediately after visit: 8a Prescriptions, 8b Labs & Mobile Diagnostics, 8c Other Particulars & Follow-Up.",
+      "Admin Daily Check (4:30 PM): Run 'Open/Unlocked Encounters' report in Desktop EHR and gently flag any chart approaching 48 hours for Provider sign-off."
+    ],
+    "pitfalls": [
+      [
+        "Using Office POS 11 for a Home Visit or Telehealth Visit",
+        "Major audit & denial trigger! House calls MUST use POS 12; Telehealth at home uses POS 10 (or payer-specified POS 02)."
+      ],
+      [
+        "Letting unsigned notes pile up until the weekend",
+        "Daily 3:30–5:30 PM lock block keeps charting stress-free and cash flowing steadily."
+      ]
+    ]
+  },
+  {
+    "slug": "08a_prescriptions_erx",
+    "title": "8a - Prescriptions (e-Rx & Prior Auths)",
+    "level": 2,
+    "phase": "Phase 3: Visit & Clinical Care",
+    "priority": "P0 CRITICAL",
+    "owner": "PROVIDER / ADMIN",
+    "sla": "Same day (Prior Auths started < 24 hrs)",
+    "goal": "Transmit prescriptions accurately to the patient's verified pharmacy and resolve pharmacy callbacks or Prior Authorizations quickly.",
+    "why": "Fast, error-free prescriptions keep patients safe, prevent hospitalizations, and earn glowing word-of-mouth referrals.",
+    "steps": [
+      "Verify the patient's active Preferred Pharmacy (name, street, phone) in Desktop EHR before transmitting.",
+      "Provider transmits e-Rx electronically and reconciles the active Medication List.",
+      "Admin checks pharmacy faxes/portal messages twice daily (10:00 AM and 3:00 PM) for:\n   • Refill requests → Queue for Provider review with last visit date & next scheduled appointment.\n   • Prior Authorizations (PA) → Start PA form immediately via CoverMyMeds / payer portal and flag Provider for clinical signature.",
+      "Update patient via quick SMS/call once a Prior Auth or alternative medication is approved so they aren't left guessing at the pharmacy counter."
+    ],
+    "pitfalls": [
+      [
+        "Sending a script to an old pharmacy on file",
+        "Always confirm preferred pharmacy at intake and check-in."
+      ],
+      [
+        "Letting Prior Auth faxes sit unread",
+        "Check the fax inbox (561-899-6997) twice daily so patients never run out of chronic meds (insulin, blood pressure, inhalers)."
+      ]
+    ]
+  },
+  {
+    "slug": "08b_labs_mobile_diagnostics",
+    "title": "8b - Labs & Mobile Diagnostics (Closed-Loop Tracker)",
+    "level": 2,
+    "phase": "Phase 3: Visit & Clinical Care",
+    "priority": "P0 CRITICAL",
+    "owner": "PROVIDER / ADMIN",
+    "sla": "Order same day; review results < 48 hrs",
+    "goal": "Track every single lab draw, EKG, portable X-ray, ultrasound, and wound culture from order to patient notification with ZERO missed results.",
+    "why": "Closing the diagnostic loop protects patient safety, prevents malpractice liability, and demonstrates clinical excellence.",
+    "steps": [
+      "When Provider orders labs or mobile diagnostics (blood draw, EKG, portable X-ray, ultrasound, wound swab), send the order electronically/fax to the mobile partner or lab.",
+      "IMMEDIATELY log the order in the MAP Pending Orders Tracker (Date Ordered, Patient Name, Test Type, Vendor, Expected Return Date).",
+      "When results arrive via portal or fax (561-899-6997): attach directly to the patient's Desktop EHR chart and flag Provider for review.",
+      "CRITICAL / ABNORMAL RESULTS: Notify Darnelle Faveur, ARNP IMMEDIATELY (do not wait for end of day!).",
+      "Once Provider signs off with instructions, contact the patient (call/portal/SMS per Provider note) to share results and document 'Patient Notified [Date/Initials]' in the chart.",
+      "Mark order CLOSED on the tracker ONLY after all 3 boxes are checked: [1] Result Received ✓  [2] Provider Signed ✓  [3] Patient Notified ✓.",
+      "Every Friday: audit any open order older than 7 days and call the lab/imaging vendor to chase missing results."
+    ],
+    "table_title": "Closed-Loop Tracking Columns (Copy to OneNote / Excel)",
+    "table_headers": [
+      "Date Ordered",
+      "Patient",
+      "Test / Mobile Diagnostic",
+      "Vendor",
+      "Result In?",
+      "MD/NP Signed?",
+      "Patient Notified?"
+    ],
+    "table_rows": [
+      [
+        "MM/DD/YY",
+        "Patient Name",
+        "CBC / CMP / A1C / EKG / X-Ray",
+        "Quest / Mobile Imaging",
+        "☐",
+        "☐",
+        "☐"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Assuming 'no news is good news'",
+        "Never assume a lab was completed! If a result isn't back in 7 days, check whether the lab visited the patient or lost the specimen."
+      ]
+    ]
+  },
+  {
+    "slug": "08c_other_particulars_referrals_followup",
+    "title": "8c - Other Particulars (Referrals, DME, Wound Care & Follow-Up)",
+    "level": 2,
+    "phase": "Phase 3: Visit & Clinical Care",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN / PROVIDER",
+    "sla": "Within 48 hours of visit",
+    "goal": "Coordinate specialist referrals, Durable Medical Equipment (DME), wound care/home health, and book the next follow-up visit before closing the encounter.",
+    "why": "Care continuity lowers hospital readmissions and turns one-time visits into loyal long-term primary care relationships.",
+    "steps": [
+      "Specialist Referrals: Fax referral order + recent SOAP note + relevant lab/imaging results + patient demographics/insurance card to the specialist office; log on the Pending Orders Tracker.",
+      "DME / Home Health / Wound Supplies: Verify Provider's signed face-to-face order and fax complete packet to the approved DME/home health agency.",
+      "Post-Hospital Transitions: Request hospital discharge summary and ensure medication reconciliation is completed within 7–14 days of discharge.",
+      "Book Next Follow-Up Visit BEFORE Closing: Schedule chronic care follow-ups (30/60/90 days), annual wellness exams, or post-hospital check-ins right away while the patient is engaged."
+    ],
+    "pitfalls": [
+      [
+        "Faxing a referral without clinical notes or insurance card",
+        "Specialists reject incomplete referrals — always attach (1) Referral Order, (2) Demographics + Insurance, and (3) Latest Visit Note."
+      ]
+    ]
+  },
+  {
+    "slug": "09_prepare_send_claims_clearinghouse",
+    "title": "9 - PREPARE & SEND CLAIMS (Clearinghouse)",
+    "level": 1,
+    "phase": "Phase 4: Revenue Cycle",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN / BILLING",
+    "sla": "Within 48–72 hours of visit",
+    "goal": "Scrub every locked encounter using our 6-Point Clean Claim Checklist and transmit error-free batches to the Clearinghouse.",
+    "why": "Hitting a >95% First-Pass Clean Claim Rate gets MAP paid in 14–21 days instead of fighting 60-day denials.",
+    "steps": [
+      "Pull all newly LOCKED encounters from Desktop EHR each afternoon (3:30 PM billing block).",
+      "Run the mandatory 6-Point Pre-Submission Claim Scrub on EVERY claim:\n   1. Patient Name, DOB & Address match the Insurance Card 100%.\n   2. Active Member ID & correct Electronic Payer ID match Step 5 Eligibility.\n   3. Rendering Provider NPI, Billing Tax ID & Taxonomy are populated accurately.\n   4. Place of Service (POS 12 Home / POS 10 or 02 Telehealth) & Modifiers (95, GT, 25) match payer rules.\n   5. Every CPT procedure code is linked to valid ICD-10 diagnosis pointers.\n   6. Chart note is signed/locked and any upfront copay collected is noted.",
+      "Batch and transmit clean claims electronically to the Clearinghouse.",
+      "Check the Clearinghouse Acceptance Report (277CA) the very next morning — any rejected claim goes straight to Page 11 for immediate <48 hr fix!"
+    ],
+    "table_title": "Top 5 Claim Denials — And How Our Scrub Stops Them",
+    "table_headers": [
+      "Common Denial Reason",
+      "How to Prevent It in Step 9"
+    ],
+    "table_rows": [
+      [
+        "Invalid Member ID / Name Mismatch",
+        "Match exact spelling & ID from Step 5 eligibility printout"
+      ],
+      [
+        "Wrong Place of Service / Missing Modifier",
+        "Verify POS 12 (Home) or POS 10/02 + Modifier 95/GT (Telehealth)"
+      ],
+      [
+        "Non-Covered / Terminated Coverage",
+        "Verified 48–72 hrs ahead in Step 5"
+      ],
+      [
+        "Missing Primary/Secondary Order",
+        "Always bill Primary first; attach Primary EOB when billing Secondary"
+      ],
+      [
+        "Timely Filing Missed",
+        "Submit within 72 hours of Date of Service — never hold claims!"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Submitting claims in bulk once a month",
+        "Monthly batching destroys cash flow and hides systematic errors — submit 2–3× weekly (within 72 hrs of visit)!"
+      ]
+    ]
+  },
+  {
+    "slug": "10_deposit_funds_map_business_account",
+    "title": "10 - DEPOSIT FUNDS & POST ERA/EOB (MAP Business Account)",
+    "level": 1,
+    "phase": "Phase 4: Revenue Cycle",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN / BILLING",
+    "sla": "Post ERAs daily; reconcile bank weekly",
+    "goal": "Accurately post every insurance ERA/EOB and patient payment in Desktop EHR and reconcile 100% of funds deposited into the MAP Business Account.",
+    "why": "Every single dollar entering the bank must match a patient encounter — clean reconciliation prevents lost checks, double-billing patients, and accounting headaches.",
+    "steps": [
+      "Download Electronic Remittance Advice (ERA / 835) files from the Clearinghouse and scan any paper EOBs/checks received by mail.",
+      "Post payments line-by-line to each patient encounter in Desktop EHR:\n   • Insurance Paid Amount\n   • Contractual Adjustment (write-off per payer contract)\n   • Patient Responsibility (Copay / Deductible / Coinsurance)\n   • Any Denial / Remark Codes (flag immediately to Page 11!)",
+      "Deposit any physical insurance or patient checks into the MAP Business Account (mobile deposit or bank branch) within 48 hours and save deposit confirmation.",
+      "Weekly Reconciliation (Fridays): Match total posted EHR payments (EFTs + Checks + Card/Self-Pay) against the MAP Business Account bank statement to the penny."
+    ],
+    "pitfalls": [
+      [
+        "Depositing a check without posting the EOB in EHR",
+        "Leaves accounts looking 'unpaid' and triggers wrong patient bills — ALWAYS scan EOB + post in EHR the same day you deposit!"
+      ],
+      [
+        "Writing off a denial as a 'contractual adjustment'",
+        "NEVER write off denied claims automatically — route every denial code straight to Page 11!"
+      ]
+    ]
+  },
+  {
+    "slug": "11_payment_issue_denial_management",
+    "title": "11 - PAYMENT ISSUE & DENIAL MANAGEMENT",
+    "level": 1,
+    "phase": "Phase 4: Revenue Cycle",
+    "priority": "P0 CRITICAL",
+    "owner": "ADMIN / BILLING",
+    "sla": "Rejections < 48 hrs | Appeals < 7 days",
+    "goal": "Rapidly fix clearinghouse rejections, appeal payer denials, and systematically work unpaid A/R aging buckets so earned revenue is never lost.",
+    "why": "Up to 65% of denied claims are never reworked by busy clinics — working this page consistently protects thousands of dollars in earned care.",
+    "steps": [
+      "TIER 1 — CLEARINGHOUSE REJECTIONS (Fix within 48 hours):\n   • Review daily Clearinghouse rejection report (missing subscriber DOB, invalid payer ID, modifier mismatch).\n   • Correct in Desktop EHR and resubmit immediately.",
+      "TIER 2 — PAYER DENIALS & PARTIAL PAYMENTS (Work within 7 days):\n   • Identify denial reason code (CARC/RARC) on the ERA/EOB.\n   • Gather required supporting documentation (locked SOAP note, medical necessity, proof of timely filing, or corrected coding).\n   • Submit Corrected Claim or Formal Payer Appeal well before the payer's appeal deadline; log Appeal Date & Reference #.",
+      "TIER 3 — WEEKLY A/R AGING REVIEW (Every Friday):\n   • Run Unpaid Insurance Claims Report grouped by age:\n     – 0–30 Days: Normal processing (monitor)\n     – 31–60 Days: Check payer portal status; call payer if no claim on file\n     – 61–90 Days: Escalate with payer representative & obtain Call Reference #\n     – 90+ Days: Flag immediately for Founder review"
+    ],
+    "table_title": "Denial Triage Priority Matrix",
+    "table_headers": [
+      "Issue Category",
+      "Target SLA",
+      "First Action"
+    ],
+    "table_rows": [
+      [
+        "Clearinghouse Rejection",
+        "< 48 Hours",
+        "Fix demographic/coding error & retransmit"
+      ],
+      [
+        "Coding / POS / Modifier Denial",
+        "< 5 Business Days",
+        "Verify with Provider if needed, send Corrected Claim"
+      ],
+      [
+        "Medical Necessity / Records Request",
+        "< 7 Days",
+        "Upload signed SOAP note + labs via payer portal/fax"
+      ],
+      [
+        "No Claim on File (>30 Days)",
+        "Weekly Check",
+        "Confirm payer ID & resubmit with proof of original transmission"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Calling a payer without logging the Call Reference #",
+        "ALWAYS record Date, Rep Name, Call Reference #, and Promised Payment Date in the EHR claim notes!"
+      ]
+    ]
+  },
+  {
+    "slug": "12_sending_differentiated_bills_patients",
+    "title": "12 - SENDING DIFFERENTIATED BILLS TO PATIENTS",
+    "level": 1,
+    "phase": "Phase 5: Billing & Growth",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN / BILLING",
+    "sla": "Within 5 days of EOB posting",
+    "goal": "Send crystal-clear, easy-to-pay patient statements separated by balance type so patients understand exactly what they owe and pay quickly.",
+    "why": "Confusing bills get ignored. Clear, respectful statements with a 1-click payment link/QR code get paid 3× faster.",
+    "steps": [
+      "Wait until ALL insurance (Primary + Secondary if applicable) has processed and posted EOBs before billing an insured patient.",
+      "Differentiate statement type clearly before sending:\n   • Type A — Insured Patient Balance: Clearly show Total Charge, Insurance Paid, Contractual Discount, and Patient Responsibility (Copay / Deductible / Coinsurance).\n   • Type B — Self-Pay Balance: Show agreed transparent Self-Pay fee minus any upfront deposit already paid.",
+      "Include our 1-click online payment link, QR code, and friendly support line (561) 899-6998 on every statement.",
+      "Deliver via preferred channel (SMS/Email e-statement first; mailed paper statement for seniors who prefer mail).",
+      "Log 'Statement #1 Sent [Date]' in Desktop EHR."
+    ],
+    "pitfalls": [
+      [
+        "Billing a dual-eligible Medicare + Medicaid patient",
+        "STOP! Verify Qualified Medicare Beneficiary (QMB) / Medicaid secondary status before sending any balance bill — balance-billing QMB patients is prohibited by Medicare rules!"
+      ]
+    ]
+  },
+  {
+    "slug": "12a_collections_payment_plans",
+    "title": "12A - Collections & Payment Plans",
+    "level": 2,
+    "phase": "Phase 5: Billing & Growth",
+    "priority": "P2 OPS",
+    "owner": "ADMIN / BILLING",
+    "sla": "30 / 60 / 90-Day Cadence",
+    "goal": "Follow a consistent, compassionate 30/60/90-day follow-up schedule that resolves unpaid balances respectfully while preserving patient dignity.",
+    "why": "Most overdue patients aren't refusing to pay — they forgot, misplaced the bill, or need a simple monthly payment plan.",
+    "steps": [
+      "Day 1: Send Statement #1 (digital +/or mail) with easy payment link.",
+      "Day 30: Send friendly Statement #2 + SMS reminder offering quick online pay or a monthly payment plan.",
+      "Day 60: Make a warm, personal courtesy phone call from Admin to check if they received the bill, verify insurance wasn't missed, or set up a small monthly autopay plan.",
+      "Day 90: Send Final Written Notice (giving 15 days to resolve or enroll in a payment plan).",
+      "Post-90 Days: Present unresolved balances to Founder for decision per written MAP policy (external collections vs. documented compassionate write-off)."
+    ],
+    "script_title": "Compassionate Day-60 Courtesy Call Script",
+    "script": "\"Hi [Name], this is [Your Name] calling from Medical Access Point. We hope you're feeling well! I'm reaching out as a quick courtesy regarding a remaining balance of $[Amount] from your [Date] visit. Did you have any questions about how insurance processed it, or would setting up a simple monthly payment plan make things easier?\"",
+    "pitfalls": [
+      [
+        "Sounding harsh or aggressive on collection calls",
+        "Medical Access Point is built on trust and compassion — always lead with helpfulness and clear options."
+      ]
+    ]
+  },
+  {
+    "slug": "12b_other_billing_challenges_disputes",
+    "title": "12B - Other Billing Challenges & Disputes",
+    "level": 2,
+    "phase": "Phase 5: Billing & Growth",
+    "priority": "P1 HIGH",
+    "owner": "ADMIN / FOUNDER",
+    "sla": "Resolve < 5 business days",
+    "goal": "Resolve billing disputes, retroactive insurance updates, secondary billing issues, and financial hardship requests smoothly and compliantly.",
+    "why": "Handling billing hiccups promptly turns potentially frustrated patients into lifelong advocates for MAP.",
+    "steps": [
+      "Pause automated collection reminders immediately while a patient's billing dispute is under active review (tag account: BILLING REVIEW).",
+      "Retroactive Insurance / New Card Provided: Verify active coverage for the original Date of Service, update Desktop EHR, and submit claim to the newly provided payer.",
+      "Secondary Insurance Missed: Attach Primary EOB and submit secondary claim before re-billing patient.",
+      "Financial Hardship Request: Document patient's situation briefly, apply MAP's written hardship policy, and obtain Founder approval before posting any discount/adjustment.",
+      "Follow up with the patient once resolved and send an updated $0 or corrected statement."
+    ],
+    "pitfalls": [
+      [
+        "Granting undocumented ad-hoc write-offs",
+        "Always document the reason (e.g., Approved Financial Hardship, Retroactive Medicaid) and Founder approval in EHR notes for clean compliance."
+      ]
+    ]
+  },
+  {
+    "slug": "13_misc_practice_management_kpis",
+    "title": "MISC - Miscellaneous Practice Management & Friday KPIs",
+    "level": 1,
+    "phase": "Phase 5: Billing & Growth",
+    "priority": "P1 HIGH",
+    "owner": "ALL STAFF",
+    "sla": "Weekly & Monthly Cadence",
+    "goal": "Keep preventative patient outreach, mobile clinical supplies, multi-state licenses, and executive KPIs running like clockwork every week.",
+    "why": "Proactive weekly maintenance prevents last-minute emergencies, keeps providers fully supplied on house calls, and drives healthy practice growth.",
+    "steps": [
+      "WEEKLY PREVENTIVE RECALL (Thursdays): Reach out to patients due for Annual Wellness Exams, 3-month diabetes/hypertension follow-ups, or post-hospitalization check-ins.",
+      "WEEKLY MOBILE KIT RESTOCK (Fridays): Verify house-call bag stock (BP cuff batteries, pulse ox, EKG electrodes, phlebotomy tubes, wound dressings, IV hydration supplies, sanitizing wipes, tablet chargers).",
+      "MONTHLY COMPLIANCE & LICENSURE CHECK (1st of Month): Review renewal dates for Multi-State NP Licenses (FL, GA, TX, MD, ME, MA, NJ), DEA, Malpractice Insurance, and Payer Credentialing/CAQH attestation (re-attest every 120 days!).",
+      "FRIDAY 15-MINUTE FOUNDER KPI HUDDLE: Review the 5 vital numbers below together every Friday afternoon."
+    ],
+    "table_title": "Friday 15-Minute Founder KPI Scorecard",
+    "table_headers": [
+      "KPI Metric",
+      "Healthy Target",
+      "This Week",
+      "Action If Off-Target"
+    ],
+    "table_rows": [
+      [
+        "Chart Lock Time",
+        "< 48 Hours",
+        "_____ hrs",
+        "Protect daily 3:30–5:30 PM lock block"
+      ],
+      [
+        "First-Pass Clean Claim Rate",
+        "> 95%",
+        "_____ %",
+        "Audit top 2 denials & update Step 9 scrub"
+      ],
+      [
+        "Days in A/R",
+        "< 35 Days",
+        "_____ days",
+        "Work 31–60 day unpaid insurance claims"
+      ],
+      [
+        "No-Show / Late Cancel Rate",
+        "< 10%",
+        "_____ %",
+        "Tighten Step 6c 24-hr SMS + confirmation call"
+      ],
+      [
+        "Open Labs / Orders > 7 Days",
+        "0 Overdue",
+        "_____ open",
+        "Call lab/imaging vendor immediately"
+      ]
+    ],
+    "pitfalls": [
+      [
+        "Missing CAQH 120-day re-attestation",
+        "Expired CAQH profiles silently pause insurance payments! Put a recurring 90-day calendar reminder on the Founder & Admin calendars."
+      ]
+    ]
+  }
+]
